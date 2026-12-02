@@ -56,9 +56,9 @@ AI Agent engineering · MCP protocol · LangGraph production state · n8n workfl
 ## Latest from XBSTACK
 
 <!-- BLOG-POST-LIST:START -->
+- [巴菲特去世：致敬我的投资偶像与11月投资复盘](https://www.xbstack.com/investing/2026-11-investment-review/)
 - [IBM Granite Embedding Vision R2 发布：从 OwnRAG 看端侧多模态 RAG、私人知识库与个人 AI 助理](https://www.xbstack.com/ai/granite-embedding-vision-r2-ownrag/)
 - [小白周刊 Vol.004｜GLM-5.4、混元 Hy-MT3 与 AI Agent 的可靠交付](https://www.xbstack.com/newsletter/vol-004/)
 - [Pydantic Pax 是什么？与 Codex、Claude Code 的区别及 Agent Harness 的未来](https://www.xbstack.com/ai/tools-lab/pydantic-pax-coding-agent-harness/)
 - [Ternary Bonsai 2.5 27B 本地部署：6GB 模型需要多少内存？GGUF、MLX 与 Agent 选型](https://www.xbstack.com/ai/ternary-bonsai-2-5-27b-local-memory-gguf-mlx/)
-- [从语音聊天到 AI 个人助理：Qwen-Audio-Live 与实时交互式 AI 的工程边界](https://www.xbstack.com/ai/qwen-audio-live-voice-agent/)
 <!-- BLOG-POST-LIST:END -->
