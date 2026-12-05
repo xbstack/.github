@@ -56,9 +56,9 @@ AI Agent engineering · MCP protocol · LangGraph production state · n8n workfl
 ## Latest from XBSTACK
 
 <!-- BLOG-POST-LIST:START -->
+- [VisionPsy2 490M 与 850M 深度研究：端侧 AI 私人助理、中文 OCR 与数据隐私](https://www.xbstack.com/ai/visionpsy-on-device-ai/)
 - [Mistral Clipstral 深度研究：多模态 Embedding、视频语义检索与本地知识库架构](https://www.xbstack.com/ai/clipstral-multimodal-embedding-video-retrieval/)
 - [MolmoWeb 2 深度研究：视觉浏览器 Agent 的训练、长任务执行与安全架构](https://www.xbstack.com/ai/molmoweb-2-browser-agent-architecture/)
 - [巴菲特去世：致敬我的投资偶像与11月投资复盘](https://www.xbstack.com/investing/2026-11-investment-review/)
 - [IBM Granite Embedding Vision R2 发布：从 OwnRAG 看端侧多模态 RAG、私人知识库与个人 AI 助理](https://www.xbstack.com/ai/granite-embedding-vision-r2-ownrag/)
-- [小白周刊 Vol.004｜GLM-5.4、混元 Hy-MT3 与 AI Agent 的可靠交付](https://www.xbstack.com/newsletter/vol-004/)
 <!-- BLOG-POST-LIST:END -->
