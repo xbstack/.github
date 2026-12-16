@@ -56,9 +56,9 @@ AI Agent engineering · MCP protocol · LangGraph production state · n8n workfl
 ## Latest from XBSTACK
 
 <!-- BLOG-POST-LIST:START -->
+- [浙大孙俊涵称攻克 JEPA：世界模型技术原理、最新进展与独立验证](https://www.xbstack.com/ai/jepa-world-model/)
 - [DeepSeek V4.1 Flash 1214 的并行工具调用：怎样缩短等待而不重复执行](https://www.xbstack.com/ai/deepseek-parallel-tool-calls/)
 - [MCP 供应链安全深度研究：86项实验观察揭示签名、启动准入与运行时权限边界](https://www.xbstack.com/ai/mcp-server-package-admission-security/)
 - [小白周刊 Vol.006｜GPT-6.3、后量子迁移与可信执行的工程成本](https://www.xbstack.com/newsletter/vol-006/)
 - [从江站下车，去肇兴过侗年：鼓楼、岜沙苗寨与稻田鱼](https://www.xbstack.com/life/zhaoxing-dong-new-year/)
-- [后量子密码（PQC）：AI 与量子时代的互联网安全变革、技术实测与未来趋势](https://www.xbstack.com/ai/post-quantum-cryptography/)
 <!-- BLOG-POST-LIST:END -->
